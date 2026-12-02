@@ -1,4 +1,5 @@
 <?php
+// van a tener que cambiar el usuario
 $servidor = "localhost";
 $usuario = "root";
 $password = "";
