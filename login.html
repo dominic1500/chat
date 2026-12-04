@@ -1,7 +1,8 @@
 //Contiene el formulario de inicio de sesión. Solicita el número de control y la contraseña, además de ofrecer un enlace para crear una cuenta nueva.
 
+
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,7 +23,7 @@
 
             <div class="mb-3">
                 <label for="control" class="form-label">
-                    Número de Control 
+                    Student ID Number
                 </label>
 
                 <input
@@ -30,14 +31,14 @@
                     class="form-control"
                     id="control"
                     name="control"
-                    placeholder="Ingresa tu número de control"
+                    placeholder="Enter your student ID number"
                     required
                 >
             </div>
 
             <div class="mb-3">
                 <label for="password" class="form-label">
-                    Contraseña 👀
+                    Password 👀
                 </label>
 
                 <input
@@ -45,24 +46,24 @@
                     class="form-control"
                     id="password"
                     name="password"
-                    placeholder="Ingresa tu contraseña"
+                    placeholder="Enter your password"
                     required
                 >
             </div>
 
             <button type="submit" class="btn btn-primary btn-login w-100">
-                Ingresar 🚪
+                Log In 🚪
             </button>
 
             <div class="registro text-center mt-3">
-                <p>¿No tienes una cuenta?</p>
+                <p>Don't have an account?</p>
 
                 <button
                     type="button"
                     class="btn btn-outline-success"
                     onclick="window.location.href='registro.html'"
                 >
-                    Crear Cuenta
+                    Create Account
                 </button>
             </div>
 
@@ -74,3 +75,4 @@
 
 </body>
 </html>
+
