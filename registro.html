@@ -1,12 +1,13 @@
 //Contiene un formulario para registrar estudiantes. Solicita nombre, apellido, número de control, semestre, especialidad, turno y contraseña.
 
+
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Registro de juicios</title>
+<title>Student Registration</title>
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
@@ -50,29 +51,29 @@ body{
 
 <div class="contenedor">
 
-    <h2 class="titulo">Registro de juicios</h2>
+    <h2 class="titulo">Student Registration</h2>
 
     <form class="row g-3" id="formulario">
 
         <div class="col-md-6">
-            <label class="form-label">Nombre</label>
+            <label class="form-label">First Name</label>
             <input type="text" class="form-control" id="nombre" name="nombre" required>
         </div>
 
         <div class="col-md-6">
-            <label class="form-label">Apellido</label>
+            <label class="form-label">Last Name</label>
             <input type="text" class="form-control" id="apellido" name="apellido" required>
         </div>
 
         <div class="col-md-6">
-            <label class="form-label">Numero de Control</label>
+            <label class="form-label">Student ID Number</label>
             <input type="text" class="form-control" id="control" name="control" required>
         </div>
 
         <div class="col-md-6">
-            <label class="form-label">Semestre</label>
+            <label class="form-label">Semester</label>
             <select class="form-select" id="semestre" name="semestre" required>
-                <option value="" selected disabled>Selecciona tu semestre</option>
+                <option value="" selected disabled>Select your semester</option>
                 <option value="1">1</option>
                 <option value="2">2</option>
                 <option value="3">3</option>
@@ -83,36 +84,38 @@ body{
         </div>
 
         <div class="col-md-6">
-            <label class="form-label">Especialidad</label>
+            <label class="form-label">Specialization</label>
             <select class="form-select" id="especialidad" name="especialidad" required>
-                <option value="" selected disabled>Selecciona tu especialidad</option>
-                <option value="Programación">Programación</option>
-                <option value="Ventas">Ventas</option>
-                <option value="Alimentos y Bebidas">Alimentos y Bebidas</option>
+                <option value="" selected disabled>Select your specialization</option>
+                <option value="Programación">Programming</option>
+                <option value="Ventas">Sales</option>
+                <option value="Alimentos y Bebidas">Food and Beverages</option>
             </select>
         </div>
 
         <div class="col-12">
-            <label class="form-label">Turno</label>
+            <label class="form-label">Shift</label>
             <select class="form-select" id="turno" name="turno" required>
-                <option value="" selected disabled>Selecciona tu turno</option>
-                <option value="Matutino">Matutino</option>
-                <option value="Vespertino">Vespertino</option>
+                <option value="" selected disabled>Select your shift</option>
+                <option value="Matutino">Morning</option>
+                <option value="Vespertino">Afternoon</option>
             </select>
         </div>
 
         <div class="col-12">
-            <label class="form-label">Contraseña</label>
+            <label class="form-label">Password</label>
             <input type="password" class="form-control" id="password" name="password" required>
         </div>
 
         <div class="col-12 text-center">
             <button type="submit" class="btn btn-crear">
-                Crear Cuenta
+                Create Account
             </button>
         </div>
     </form>
 </div>
+
 <script src="registro.js"></script>
+
 </body>
 </html>
