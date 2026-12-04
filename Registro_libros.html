@@ -1,10 +1,11 @@
 //Muestra un catálogo de libros con imagen, título, precio y botón para agregarlos. También incluye una lista de libros seleccionados, el total de la compra y un botón para comprar.
+
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mis cartas</title>
+    <title>My Books</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
@@ -62,11 +63,10 @@
         }
 
        .card {
-    background-color: transparent;
-     background-color: rgba(255, 255, 255, 0.1);
+            background-color: transparent;
+            background-color: rgba(255, 255, 255, 0.1);
        }
 
-       /* Estilo para la lista y botón Eliminar */
        .item-libro {
             display: flex;
             justify-content: space-between;
@@ -96,24 +96,23 @@
 
 <body>
     <header class="titulo">
-        <h1>Libreria 67</h1>
-         <h1 id="mensaje">Bienvenido</h1>
+        <h1>Library 67</h1>
+        <h1 id="mensaje">Welcome</h1>
 
-                <button
-                    type="button"
-                    class="btn btn-outline-success"
-                    onclick="window.location.href='login.html'">salir a inicio de sesión</button>
-                    
-                <button
-                    type="button"
-                    class="btn btn-outline-success"
-                    onclick="window.location.href='aunnada.hmtml'">carrito de compras</button>
-                          
-                <button
-                    type="button"
-                    class="btn btn-outline-success"
-                    onclick="window.location.href='quevesaqui.htjscss'">la otra cosa que pidio la profa</button>
-    </header>
+        <button
+            type="button"
+            class="btn btn-outline-success"
+            onclick="window.location.href='login.html'">Back to Login</button>
+
+        <button
+            type="button"
+            class="btn btn-outline-success"
+            onclick="window.location.href='aunnada.hmtml'">Shopping Cart</button>
+
+        <button
+            type="button"
+            class="btn btn-outline-success"
+            onclick="window.location.href='quevesaqui.htjscss'">The Other Thing Requested by the Teacher</button>
     </header>
 
     <main>
@@ -122,36 +121,36 @@
             <section class="card">
                 <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png">
                 <div class="card-body">
-                    <h4 class="card-title">aplicacion de la administracion</h4>
-                    <p class="card-text">precio: $300 pesos mexicanos</p>
-                    <a href="#" class="btn btn-primary btn-registrar">agregar</a>
+                    <h4 class="card-title">Applications of Management</h4>
+                    <p class="card-text">Price: $300 Mexican pesos</p>
+                    <a href="#" class="btn btn-primary btn-registrar">Add</a>
                 </div>
             </section>
 
             <section class="card">
                 <img src="https://libreriacienciaycultura.vercel.app/assets/img/estudios_literarios.png">
                 <div class="card-body">
-                    <h4 class="card-title">estudios literarios</h4>
-                    <p class="card-text">precio: $250 pesos mexicanos</p>
-                    <a href="#" class="btn btn-primary btn-registrar">agregar</a>
+                    <h4 class="card-title">Literary Studies</h4>
+                    <p class="card-text">Price: $250 Mexican pesos</p>
+                    <a href="#" class="btn btn-primary btn-registrar">Add</a>
                 </div>
             </section>
 
             <section class="card">
                 <img src="https://libreriacienciaycultura.vercel.app/assets/img/materia_y_energia.png">
                 <div class="card-body">
-                    <h4 class="card-title">materia y energia</h4>
-                    <p class="card-text">precio: $200 pesos mexicanos</p>
-                    <a href="#" class="btn btn-primary btn-registrar">agregar</a>
+                    <h4 class="card-title">Matter and Energy</h4>
+                    <p class="card-text">Price: $200 Mexican pesos</p>
+                    <a href="#" class="btn btn-primary btn-registrar">Add</a>
                 </div>
             </section>
 
             <section class="card">
                 <img src="https://libreriacienciaycultura.vercel.app/assets/img/conciencia_historica2.png">
                 <div class="card-body">
-                    <h4 class="card-title">conciencia historica</h4>
-                    <p class="card-text">precio: $250 pesos mexicanos</p>
-                    <a href="#" class="btn btn-primary btn-registrar">agregar</a>
+                    <h4 class="card-title">Historical Awareness</h4>
+                    <p class="card-text">Price: $250 Mexican pesos</p>
+                    <a href="#" class="btn btn-primary btn-registrar">Add</a>
                 </div>
             </section>
 
@@ -159,17 +158,18 @@
     </main>
 
     <div class="lista">
-    <h2>Registro de libros</h2>
-    <label>Lista de tus libros</label>
-    <ul id="lista-libros"></ul>
-    <p id="total">Total: $0 pesos mexicanos</p>
-</div>
+        <h2>Book Registration</h2>
+        <label>Your Book List</label>
+        <ul id="lista-libros"></ul>
+        <p id="total">Total: $0 Mexican pesos</p>
+    </div>
+
     <button type="button" class="elegante" id="btn-comprar">
-    Comprar
-</button>
-       
+        Buy
+    </button>
 
     <script src="Registro_libros.js"></script>
 
-</body> 
+</body>
 </html>
+
